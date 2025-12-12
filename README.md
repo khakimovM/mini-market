@@ -3,8 +3,8 @@
 **Ism:** Xakimov Muxammadaziz  
 **Vazifa davomiyligi:** 8 soat (misol)  
 **Qiyin joylar:** Vanilla JS bilan Reactni bir loyihada uyg‘unlashtirish; React buildni statik sahifaga joylash.  
-**Demo:** (agar GitHub Pages yoki Netlify bo‘lsa)  
-**Repo:** https://github.com/username/mini-marketplace
+**Demo:** https://mini-market-git-main-azizs-projects-2c44884c.vercel.app/
+**Repo:** https://github.com/khakimovM/mini-market
 
 ## Loyihaning tuzilishi
 
